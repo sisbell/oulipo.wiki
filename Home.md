@@ -60,8 +60,8 @@ The first alpha release will target another 6 of the principles
 ### Release Milestones
 * Initial release of features August 2017
 * Alpha release (includes browsing and publishing) Early 2018
-* Production release mid-late 2018
-* Micropayments 2019
-* Federated Servers 2019
+* Micropayments 2018
+* Federated Servers 2018
+* Production release early-mid 2019
 
 
