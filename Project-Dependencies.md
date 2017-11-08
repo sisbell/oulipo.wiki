@@ -5,3 +5,4 @@ The following are the major dependencies of OulipoMachine
 * [LevelDB in Java](https://github.com/dain/leveldb)
 * [Apache FreeMarker (Templates used for SPARQL Queries)](http://freemarker.org/)
 * [JavaFX (Browser)](https://en.wikipedia.org/wiki/JavaFX)
+* [IPFS (Document/Media Distribution)](https://ipfs.io/)
