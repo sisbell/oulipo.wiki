@@ -63,15 +63,6 @@ The following cover the basic PUT, GET, POST operations
 | GET | ted://1.2.0.3.5.0.1.1.2/virtual | Get list of vspans/text and linkIds of document 1.1.2 | retrieve-v |
 | GET | ted://1.2.0.3.5.0.1.1.2.0.1.1~1.100 | Get VSpan 1.1~1.100  |
 
-#### Document Editing
-| OP | URI | Description | FEBE Protocol Equivalent|
-| --- | --- | --- | --- |
-| POST | ted://1.2.0.3.5.0.1.1.2.0.1.533/insert | Insert text at position 533 within document | insert |
-| POST | ted://1.2.0.3.5.0.1.1.2.0.1.50/copy | Virtually copy contents of VSpans to position 50  | copy |
-| DELETE | ted://1.2.0.3.5.0.1.1.2.0.1.50~1.20| Delete 20 bytes starting at position 50| delete |
-| POST | ted://1.2.0.3.5.0.1.1.2/swap/1.50~1.20,1.100 ~ 50 | Swap VSpans | swap |
-
-
 
 
 
