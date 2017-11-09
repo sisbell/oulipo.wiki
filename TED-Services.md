@@ -5,6 +5,8 @@ Tumbler addresses are an excellent way to define resources like documents and us
 
 The motivation for the ted scheme is to create a uniform interface (for these tumbler resources) similar to HTTP GET, PUT, POST and DELETE. We also introduce some additional qualifiers and standards so that we can convert some of the Udanax protocols into one of these four resource operations. In some cases, this will increase the ease of use of the API at the the expense of the generality of a specific FEBE command.
 
+TED Operations create resources, meta-data and topological links between data. [Document Operations](https://github.com/sisbell/oulipo/wiki/Op-Codes) for editing text are those that operate directly on the streams and are compiled into a DocumentFile.
+
 # Format
 
 A tumbler address with a ted scheme looks like
