@@ -2,13 +2,13 @@
   * [Overview][overview]
   * [Dependencies][dependencies]
   * [Object Model][model]
-  * [TED Operations][ted]
+  * [TED Services][ted]
   * Security
     * [Authentication][auth]
     * [Keystore][keystore]
   * [Storage Service][storage]
 
-[ted]: https://github.com/sisbell/oulipo/wiki/TED-Operations
+[ted]: https://github.com/sisbell/oulipo/wiki/TED-Services
 [overview]: https://github.com/sisbell/oulipo/wiki
 [auth]: https://github.com/sisbell/oulipo/wiki/Authentication
 [keystore]: https://github.com/sisbell/oulipo/wiki/Oulipo-Keystore
