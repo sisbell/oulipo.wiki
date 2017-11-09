@@ -1,6 +1,8 @@
 # OulipoMachine
   * [Overview][overview]
   * [Dependencies][dependencies]
+  * Document
+    * [Op Codes][ops]
   * [Object Model][model]
   * [TED Services][ted]
   * Security
@@ -8,6 +10,7 @@
     * [Keystore][keystore]
   * [Storage Service][storage]
 
+[ops]: https://github.com/sisbell/oulipo/wiki/Op-Codes
 [ted]: https://github.com/sisbell/oulipo/wiki/TED-Services
 [overview]: https://github.com/sisbell/oulipo/wiki
 [auth]: https://github.com/sisbell/oulipo/wiki/Authentication
