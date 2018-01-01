@@ -26,7 +26,7 @@ Future features will include:
 * JavaFX Content Publisher
 * Viewing of links between documents
 * Access tokens for temporary permissions to access/edit documents
-* Micropayments
+* Micropayments - Separate project: follow at [ZuseCoin](https://twitter.com/zusecoin)
 * Keystore and Security UI
 * Search document text
 * Assistants for writing constrained literature (in the Oulipo sense) and non-sequential writing
